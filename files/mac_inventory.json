@@ -11,7 +11,9 @@
 				"MOTHERBOARD MODEL": "MMFJ3FN/A",
 				"MOTHERBOARD SERIAL NUMBER": "XP4KPR4FX0",
 				"SERIAL NUMBER": "XP4KPR4FX0",
-				"TYPE": "Mac mini"
+				"TYPE": "Mac mini",
+				"ASSET TAG": "",
+				"BIOS DATE": ""
 			}
 		],
 		"CONTROLLERS": [],
@@ -839,7 +841,9 @@
 				"HOME": "/var/empty",
 				"LOGIN": "nobody",
 				"NAME": "nobody",
-				"SHELL": "/usr/bin/false"
+				"SHELL": "/usr/bin/false",
+				"GROUP ID": "",
+				"USER ID": ""
 			},
 			{
 				"GROUP ID": "0",
@@ -1150,14 +1154,16 @@
 				"LOGIN": "_update_sharing",
 				"NAME": "_update_sharing",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "95"
+				"USER ID": "95",
+				"GROUP ID": ""
 			},
 			{
 				"HOME": "/var/empty",
 				"LOGIN": "_installer",
 				"NAME": "_installer",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "96"
+				"USER ID": "96",
+				"GROUP ID": ""
 			},
 			{
 				"GROUP ID": "97",
@@ -1172,7 +1178,8 @@
 				"LOGIN": "_ftp",
 				"NAME": "_ftp",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "98"
+				"USER ID": "98",
+				"GROUP ID": ""
 			},
 			{
 				"GROUP ID": "99",
@@ -1283,21 +1290,24 @@
 				"LOGIN": "_krbtgt",
 				"NAME": "_krbtgt",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "217"
+				"USER ID": "217",
+				"GROUP ID": ""
 			},
 			{
 				"HOME": "/var/empty",
 				"LOGIN": "_kadmin_admin",
 				"NAME": "_kadmin_admin",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "218"
+				"USER ID": "218",
+				"GROUP ID": ""
 			},
 			{
 				"HOME": "/var/empty",
 				"LOGIN": "_kadmin_changepw",
 				"NAME": "_kadmin_changepw",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "219"
+				"USER ID": "219",
+				"GROUP ID": ""
 			},
 			{
 				"GROUP ID": "220",
@@ -1352,42 +1362,48 @@
 				"LOGIN": "_avbdeviced",
 				"NAME": "_avbdeviced",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "229"
+				"USER ID": "229",
+				"GROUP ID": ""
 			},
 			{
 				"HOME": "/var/empty",
 				"LOGIN": "_krb_krbtgt",
 				"NAME": "_krb_krbtgt",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "230"
+				"USER ID": "230",
+				"GROUP ID": ""
 			},
 			{
 				"HOME": "/var/empty",
 				"LOGIN": "_krb_kadmin",
 				"NAME": "_krb_kadmin",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "231"
+				"USER ID": "231",
+				"GROUP ID": ""
 			},
 			{
 				"HOME": "/var/empty",
 				"LOGIN": "_krb_changepw",
 				"NAME": "_krb_changepw",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "232"
+				"USER ID": "232",
+				"GROUP ID": ""
 			},
 			{
 				"HOME": "/var/empty",
 				"LOGIN": "_krb_kerberos",
 				"NAME": "_krb_kerberos",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "233"
+				"USER ID": "233",
+				"GROUP ID": ""
 			},
 			{
 				"HOME": "/var/empty",
 				"LOGIN": "_krb_anonymous",
 				"NAME": "_krb_anonymous",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "234"
+				"USER ID": "234",
+				"GROUP ID": ""
 			},
 			{
 				"GROUP ID": "235",
@@ -1458,7 +1474,8 @@
 				"LOGIN": "_krbfast",
 				"NAME": "_krbfast",
 				"SHELL": "/usr/bin/false",
-				"USER ID": "246"
+				"USER ID": "246",
+				"GROUP ID": ""
 			},
 			{
 				"GROUP ID": "247",
@@ -1892,29 +1909,61 @@
 				"DESCRIPTION": "lo0",
 				"IP ADDRESS": "127.0.0.1",
 				"MTU": "16384",
-				"NETMASK": "0xff000000"
+				"NETMASK": "0xff000000",
+				"GATEWAY": "",
+				"MAC ADDRESS": "",
+				"NETWORK NUMBER": "",
+				"SPEED": "",
+				"STATUS": "",
+				"TYPE": ""
 			},
 			{
 				"DESCRIPTION": "gif0",
-				"MTU": "1280"
+				"MTU": "1280",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"MAC ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": "",
+				"STATUS": "",
+				"TYPE": ""
 			},
 			{
 				"DESCRIPTION": "stf0",
-				"MTU": "1280"
+				"MTU": "1280",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"MAC ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": "",
+				"STATUS": "",
+				"TYPE": ""
 			},
 			{
 				"DESCRIPTION": "anpi0",
 				"MAC ADDRESS": "06:ac:1c:00:1c:80",
 				"MTU": "1500",
 				"STATUS": "inactive",
-				"TYPE": "none\n"
+				"TYPE": "none\n",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": ""
 			},
 			{
 				"DESCRIPTION": "anpi1",
 				"MAC ADDRESS": "06:ac:1c:00:1c:81",
 				"MTU": "1500",
 				"STATUS": "inactive",
-				"TYPE": "none\n"
+				"TYPE": "none\n",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": ""
 			},
 			{
 				"DESCRIPTION": "en0",
@@ -1924,48 +1973,81 @@
 				"NETMASK": "0xffffff00",
 				"SPEED": "1000baseT",
 				"STATUS": "active",
-				"TYPE": "autoselect"
+				"TYPE": "autoselect",
+				"GATEWAY": "",
+				"NETWORK NUMBER": ""
 			},
 			{
 				"DESCRIPTION": "en4",
 				"MAC ADDRESS": "06:ac:1c:00:1c:60",
 				"MTU": "1500",
 				"STATUS": "inactive",
-				"TYPE": "none\n"
+				"TYPE": "none\n",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": ""
 			},
 			{
 				"DESCRIPTION": "en5",
 				"MAC ADDRESS": "06:ac:1c:00:1c:61",
 				"MTU": "1500",
 				"STATUS": "inactive",
-				"TYPE": "none\n"
+				"TYPE": "none\n",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": ""
 			},
 			{
 				"DESCRIPTION": "en2",
 				"MAC ADDRESS": "36:67:93:f3:6e:c0",
 				"MTU": "1500",
 				"STATUS": "inactive",
-				"TYPE": "autoselect"
+				"TYPE": "autoselect",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": ""
 			},
 			{
 				"DESCRIPTION": "en3",
 				"MAC ADDRESS": "36:67:93:f3:6e:c4",
 				"MTU": "1500",
 				"STATUS": "inactive",
-				"TYPE": "autoselect"
+				"TYPE": "autoselect",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": ""
 			},
 			{
 				"DESCRIPTION": "bridge0",
 				"MAC ADDRESS": "36:67:93:f3:6e:c0",
 				"MTU": "1500",
 				"STATUS": "inactive",
-				"TYPE": "<unknown"
+				"TYPE": "<unknown",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": ""
 			},
 			{
 				"DESCRIPTION": "ap1",
 				"MAC ADDRESS": "7a:ce:e3:5a:d2:b2",
 				"MTU": "1500",
-				"TYPE": "autoselect"
+				"TYPE": "autoselect",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": "",
+				"STATUS": ""
 			},
 			{
 				"DESCRIPTION": "en1",
@@ -1974,36 +2056,82 @@
 				"MTU": "1500",
 				"NETMASK": "0xffffff00",
 				"STATUS": "active",
-				"TYPE": "autoselect\n"
+				"TYPE": "autoselect\n",
+				"GATEWAY": "",
+				"NETWORK NUMBER": "",
+				"SPEED": ""
 			},
 			{
 				"DESCRIPTION": "awdl0",
 				"MAC ADDRESS": "b2:ce:7d:8f:f3:2d",
 				"MTU": "1500",
 				"STATUS": "active",
-				"TYPE": "autoselect\n"
+				"TYPE": "autoselect\n",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": ""
 			},
 			{
 				"DESCRIPTION": "llw0",
 				"MAC ADDRESS": "b2:ce:7d:8f:f3:2d",
 				"MTU": "1500",
-				"TYPE": "autoselect"
+				"TYPE": "autoselect",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": "",
+				"STATUS": ""
 			},
 			{
 				"DESCRIPTION": "utun0",
-				"MTU": "1500"
+				"MTU": "1500",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"MAC ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": "",
+				"STATUS": "",
+				"TYPE": ""
 			},
 			{
 				"DESCRIPTION": "utun1",
-				"MTU": "1380"
+				"MTU": "1380",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"MAC ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": "",
+				"STATUS": "",
+				"TYPE": ""
 			},
 			{
 				"DESCRIPTION": "utun2",
-				"MTU": "2000"
+				"MTU": "2000",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"MAC ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": "",
+				"STATUS": "",
+				"TYPE": ""
 			},
 			{
 				"DESCRIPTION": "utun3",
-				"MTU": "1000"
+				"MTU": "1000",
+				"GATEWAY": "",
+				"IP ADDRESS": "",
+				"MAC ADDRESS": "",
+				"NETMASK": "",
+				"NETWORK NUMBER": "",
+				"SPEED": "",
+				"STATUS": "",
+				"TYPE": ""
 			}
 		],
 		"PORTS": [],
@@ -2011,7 +2139,8 @@
 			{
 				"DESCRIPTION": " HP LaserJet 500 colorMFP M570dn (A634B0)",
 				"NAME": " HP_LaserJet_500_colorMFP_M570dn__A634B0_",
-				"PORT": " dnssd://HP%20LaserJet%20500%20colorMFP%20M570dn%20(A634B0)._pdl-datastream._tcp.local./?bidi"
+				"PORT": " dnssd://HP%20LaserJet%20500%20colorMFP%20M570dn%20(A634B0)._pdl-datastream._tcp.local./?bidi",
+				"DRIVER": ""
 			}
 		],
 		"REPOSITORY": [],
@@ -2024,7 +2153,11 @@
 				"MINOR": "2",
 				"NAME": "Folder Actions Setup",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.2"
+				"VERSION": "1.2",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2033,7 +2166,11 @@
 				"MINOR": "0",
 				"NAME": "Keychain Access",
 				"PUBLISHER": "Apple",
-				"VERSION": "11.0"
+				"VERSION": "11.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2042,7 +2179,11 @@
 				"MINOR": "1",
 				"NAME": "Ticket Viewer",
 				"PUBLISHER": "Apple",
-				"VERSION": "4.1"
+				"VERSION": "4.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2051,7 +2192,11 @@
 				"MINOR": "0",
 				"NAME": "Wireless Diagnostics",
 				"PUBLISHER": "Apple",
-				"VERSION": "11.0"
+				"VERSION": "11.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2060,7 +2205,11 @@
 				"MINOR": "0",
 				"NAME": "iOS App Installer",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2069,7 +2218,11 @@
 				"MINOR": "1",
 				"NAME": "Finder",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.1"
+				"VERSION": "26.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2078,7 +2231,11 @@
 				"MINOR": "1",
 				"NAME": "AirDrop",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.1"
+				"VERSION": "26.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2087,7 +2244,11 @@
 				"MINOR": "1",
 				"NAME": "Computer",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.1"
+				"VERSION": "26.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2096,7 +2257,11 @@
 				"MINOR": "1",
 				"NAME": "Network",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.1"
+				"VERSION": "26.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2105,7 +2270,11 @@
 				"MINOR": "1",
 				"NAME": "Recents",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.1"
+				"VERSION": "26.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2114,7 +2283,11 @@
 				"MINOR": "1",
 				"NAME": "iCloud Drive",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.1"
+				"VERSION": "26.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2123,7 +2296,11 @@
 				"MINOR": "3",
 				"NAME": "Dictionary",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.3.0"
+				"VERSION": "2.3.0",
+				"PATCH": "0",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2131,7 +2308,12 @@
 				"MAJOR": "36",
 				"NAME": "FaceTime",
 				"PUBLISHER": "Apple",
-				"VERSION": "36"
+				"VERSION": "36",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2140,7 +2322,11 @@
 				"MINOR": "0",
 				"NAME": "Find My",
 				"PUBLISHER": "Apple",
-				"VERSION": "4.0"
+				"VERSION": "4.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2149,7 +2335,11 @@
 				"MINOR": "0",
 				"NAME": "Font Book",
 				"PUBLISHER": "Apple",
-				"VERSION": "11.0"
+				"VERSION": "11.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2158,7 +2348,11 @@
 				"MINOR": "1",
 				"NAME": "Freeform",
 				"PUBLISHER": "Apple",
-				"VERSION": "4.1"
+				"VERSION": "4.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2167,7 +2361,11 @@
 				"MINOR": "0",
 				"NAME": "Games",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2176,7 +2374,11 @@
 				"MINOR": "0",
 				"NAME": "Home",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.0"
+				"VERSION": "10.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2185,7 +2387,11 @@
 				"MINOR": "0",
 				"NAME": "Image Capture",
 				"PUBLISHER": "Apple",
-				"VERSION": "8.0"
+				"VERSION": "8.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Apple Silicon",
@@ -2194,7 +2400,11 @@
 				"MINOR": "0",
 				"NAME": "Image Playground",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2203,7 +2413,11 @@
 				"MINOR": "0",
 				"NAME": "Journal",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.0"
+				"VERSION": "2.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2212,7 +2426,11 @@
 				"MINOR": "0",
 				"NAME": "Mail",
 				"PUBLISHER": "Apple",
-				"VERSION": "16.0"
+				"VERSION": "16.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2221,7 +2439,11 @@
 				"MINOR": "0",
 				"NAME": "Maps",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.0"
+				"VERSION": "3.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2230,7 +2452,11 @@
 				"MINOR": "0",
 				"NAME": "Messages",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.0"
+				"VERSION": "26.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2239,7 +2465,11 @@
 				"MINOR": "2",
 				"NAME": "Mission Control",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.2"
+				"VERSION": "1.2",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2249,7 +2479,10 @@
 				"MINOR": "6",
 				"NAME": "Music",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.6.1"
+				"VERSION": "1.6.1",
+				"PATCH": "1",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2258,7 +2491,11 @@
 				"MINOR": "1",
 				"NAME": "News",
 				"PUBLISHER": "Apple",
-				"VERSION": "11.1"
+				"VERSION": "11.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2267,7 +2504,11 @@
 				"MINOR": "13",
 				"NAME": "Notes",
 				"PUBLISHER": "Apple",
-				"VERSION": "4.13"
+				"VERSION": "4.13",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2277,7 +2518,10 @@
 				"MINOR": "0",
 				"NAME": "CoreLocationAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "3060.0.18"
+				"VERSION": "3060.0.18",
+				"PATCH": "18",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2286,7 +2530,11 @@
 				"MAJOR": "369",
 				"NAME": "CoreServicesUIAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "369"
+				"VERSION": "369",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2295,7 +2543,11 @@
 				"MINOR": "0",
 				"NAME": "Coverage Details",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2304,7 +2556,11 @@
 				"MINOR": "0",
 				"NAME": "Database Events",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0.6"
+				"VERSION": "1.0.6",
+				"PATCH": "6",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2313,7 +2569,11 @@
 				"MINOR": "0",
 				"NAME": "Diagnostics Reporter",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2322,7 +2582,11 @@
 				"MINOR": "0",
 				"NAME": "DiscHelper",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2331,7 +2595,11 @@
 				"MINOR": "0",
 				"NAME": "DiskImageMounter",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2341,7 +2609,10 @@
 				"MINOR": "8",
 				"NAME": "Dock",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.8"
+				"VERSION": "1.8",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2350,7 +2621,11 @@
 				"MINOR": "0",
 				"NAME": "Dwell Control",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2359,7 +2634,11 @@
 				"MINOR": "0",
 				"NAME": "Enhanced Logging",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2368,7 +2647,11 @@
 				"MINOR": "0",
 				"NAME": "Erase Assistant",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2377,7 +2660,11 @@
 				"MINOR": "0",
 				"NAME": "EscrowSecurityAlert",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2386,7 +2673,11 @@
 				"MINOR": "0",
 				"NAME": "Family",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2395,7 +2686,11 @@
 				"MINOR": "0",
 				"NAME": "FamilyExtensionHost",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2404,7 +2699,11 @@
 				"MINOR": "0",
 				"NAME": "FileProvider-Feedback",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2413,7 +2712,11 @@
 				"MINOR": "0",
 				"NAME": "FolderActionsDispatcher",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2422,7 +2725,11 @@
 				"MINOR": "0",
 				"NAME": "Game Center",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2431,7 +2738,11 @@
 				"MINOR": "0",
 				"NAME": "GameOverlayUI",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2440,7 +2751,11 @@
 				"MINOR": "1",
 				"NAME": "Games",
 				"PUBLISHER": "Apple",
-				"VERSION": "820.1.14"
+				"VERSION": "820.1.14",
+				"PATCH": "14",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2449,7 +2764,11 @@
 				"MINOR": "0",
 				"NAME": "IOUIAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2458,7 +2777,11 @@
 				"MINOR": "1",
 				"NAME": "Image Events",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.1.6"
+				"VERSION": "1.1.6",
+				"PATCH": "6",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2466,7 +2789,12 @@
 				"MAJOR": "2416",
 				"NAME": "Install Command Line Developer Tools",
 				"PUBLISHER": "Apple",
-				"VERSION": "2416"
+				"VERSION": "2416",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2475,7 +2803,11 @@
 				"MINOR": "0",
 				"NAME": "Install in Progress",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.0"
+				"VERSION": "3.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2484,7 +2816,11 @@
 				"MINOR": "0",
 				"NAME": "Installer Progress",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2493,7 +2829,11 @@
 				"MINOR": "2",
 				"NAME": "Installer",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.2.0"
+				"VERSION": "6.2.0",
+				"PATCH": "0",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2501,7 +2841,12 @@
 				"MAJOR": "326",
 				"NAME": "JavaLauncher",
 				"PUBLISHER": "Apple",
-				"VERSION": "326"
+				"VERSION": "326",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2509,7 +2854,12 @@
 				"MAJOR": "10",
 				"NAME": "KeyboardAccessAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "10"
+				"VERSION": "10",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2518,7 +2868,11 @@
 				"MINOR": "0",
 				"NAME": "KeyboardSetupAssistant",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2527,7 +2881,11 @@
 				"MINOR": "0",
 				"NAME": "Keychain Circle Notification",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2536,7 +2894,11 @@
 				"MINOR": "0",
 				"NAME": "Language Chooser",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2545,7 +2907,11 @@
 				"MINOR": "0",
 				"NAME": "MDMMigrationTrampoline",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2554,7 +2920,11 @@
 				"MINOR": "2",
 				"NAME": "MTLReplayer",
 				"PUBLISHER": "Apple",
-				"VERSION": "311.2"
+				"VERSION": "311.2",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2563,7 +2933,11 @@
 				"MINOR": "0",
 				"NAME": "ManagedClient",
 				"PUBLISHER": "Apple",
-				"VERSION": "18.0"
+				"VERSION": "18.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2572,7 +2946,11 @@
 				"MINOR": "5",
 				"NAME": "Memory Slot Utility",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.5.3"
+				"VERSION": "1.5.3",
+				"PATCH": "3",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2581,7 +2959,11 @@
 				"MINOR": "0",
 				"NAME": "Music Recognition",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2590,7 +2972,11 @@
 				"MINOR": "2",
 				"NAME": "NetAuthAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.2"
+				"VERSION": "6.2",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2599,7 +2985,11 @@
 				"MINOR": "0",
 				"NAME": "Notification Centre",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2608,7 +2998,11 @@
 				"MINOR": "0",
 				"NAME": "NowPlayingTouchUI",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2618,7 +3012,10 @@
 				"MINOR": "0",
 				"NAME": "OBEXAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "9.0"
+				"VERSION": "9.0",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2628,7 +3025,10 @@
 				"MINOR": "9",
 				"NAME": "ODSAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.9"
+				"VERSION": "1.9",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2637,7 +3037,11 @@
 				"MINOR": "0",
 				"NAME": "OSDUIHelper",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2646,7 +3050,11 @@
 				"MINOR": "0",
 				"NAME": "PIPAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.0"
+				"VERSION": "2.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2655,7 +3063,11 @@
 				"MINOR": "1",
 				"NAME": "Paired Devices",
 				"PUBLISHER": "Apple",
-				"VERSION": "7.1"
+				"VERSION": "7.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2664,13 +3076,24 @@
 				"MINOR": "0",
 				"NAME": "Pass Viewer",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
 				"INSTALLATION DATE": "10/29/25, 2:21 AM",
 				"NAME": "PassViewer",
-				"PUBLISHER": "Apple"
+				"PUBLISHER": "Apple",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MAJOR": "",
+				"MINOR": "",
+				"VERSION": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2679,7 +3102,11 @@
 				"MINOR": "0",
 				"NAME": "PeopleMessageService",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2688,7 +3115,11 @@
 				"MINOR": "0",
 				"NAME": "Contacts",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2697,7 +3128,11 @@
 				"MINOR": "0",
 				"NAME": "PosterBoard",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2706,7 +3141,11 @@
 				"MINOR": "0",
 				"NAME": "PowerChime",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2715,7 +3154,11 @@
 				"MINOR": "0",
 				"NAME": "PreviewShell",
 				"PUBLISHER": "Apple",
-				"VERSION": "16.0"
+				"VERSION": "16.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2724,7 +3167,11 @@
 				"MINOR": "25",
 				"NAME": "Pro Display Calibrator",
 				"PUBLISHER": "Apple",
-				"VERSION": "211.25"
+				"VERSION": "211.25",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2733,7 +3180,11 @@
 				"MINOR": "13",
 				"NAME": "Problem Reporter",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.13"
+				"VERSION": "10.13",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2742,7 +3193,11 @@
 				"MINOR": "0",
 				"NAME": "Profile Installer",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2751,7 +3206,11 @@
 				"MINOR": "1",
 				"NAME": "RapportUIAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "7.1"
+				"VERSION": "7.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2760,7 +3219,11 @@
 				"MINOR": "200",
 				"NAME": "RegisterPluginIMApp",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.200"
+				"VERSION": "26.200",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2769,7 +3232,11 @@
 				"MINOR": "9",
 				"NAME": "ARDAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.9.8"
+				"VERSION": "3.9.8",
+				"PATCH": "8",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2778,7 +3245,11 @@
 				"MINOR": "9",
 				"NAME": "Remote Desktop Message",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.9.8"
+				"VERSION": "3.9.8",
+				"PATCH": "8",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2787,7 +3258,11 @@
 				"MINOR": "9",
 				"NAME": "SSMenuAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.9.8"
+				"VERSION": "3.9.8",
+				"PATCH": "8",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Apple Silicon",
@@ -2796,7 +3271,11 @@
 				"MINOR": "0",
 				"NAME": "Rosetta 2 Updater",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2805,7 +3284,11 @@
 				"MINOR": "0",
 				"NAME": "Screen Time",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.0"
+				"VERSION": "3.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2814,7 +3297,11 @@
 				"MINOR": "0",
 				"NAME": "ScreenSaverEngine",
 				"PUBLISHER": "Apple",
-				"VERSION": "5.0"
+				"VERSION": "5.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2823,7 +3310,11 @@
 				"MINOR": "0",
 				"NAME": "App Store",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.0"
+				"VERSION": "3.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2832,7 +3323,11 @@
 				"MINOR": "0",
 				"NAME": "Apps",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2841,7 +3336,11 @@
 				"MINOR": "10",
 				"NAME": "Automator",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.10"
+				"VERSION": "2.10",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2850,7 +3349,11 @@
 				"MINOR": "1",
 				"NAME": "Books",
 				"PUBLISHER": "Apple",
-				"VERSION": "8.1"
+				"VERSION": "8.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2859,7 +3362,11 @@
 				"MINOR": "0",
 				"NAME": "Calculator",
 				"PUBLISHER": "Apple",
-				"VERSION": "12.0"
+				"VERSION": "12.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2868,7 +3375,11 @@
 				"MINOR": "0",
 				"NAME": "Calendar",
 				"PUBLISHER": "Apple",
-				"VERSION": "16.0"
+				"VERSION": "16.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2878,7 +3389,10 @@
 				"MINOR": "18",
 				"NAME": "Chess",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.18"
+				"VERSION": "3.18",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2887,7 +3401,11 @@
 				"MINOR": "1",
 				"NAME": "Clock",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.1"
+				"VERSION": "1.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2896,7 +3414,11 @@
 				"MINOR": "0",
 				"NAME": "Contacts",
 				"PUBLISHER": "Apple",
-				"VERSION": "14.0"
+				"VERSION": "14.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2905,7 +3427,11 @@
 				"MINOR": "7",
 				"NAME": "SystemUIServer",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.7"
+				"VERSION": "1.7",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2914,7 +3440,11 @@
 				"MINOR": "0",
 				"NAME": "TextInputMenuAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2923,7 +3453,11 @@
 				"MINOR": "1",
 				"NAME": "TextInputSwitcher",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.1"
+				"VERSION": "1.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2932,7 +3466,11 @@
 				"MINOR": "0",
 				"NAME": "ThermalTrap",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2940,7 +3478,12 @@
 				"MAJOR": "13",
 				"NAME": "TMHelperAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "13"
+				"VERSION": "13",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2949,7 +3492,11 @@
 				"MINOR": "0",
 				"NAME": "Tips",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2958,7 +3505,11 @@
 				"MINOR": "0",
 				"NAME": "UIKitSystem",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2967,7 +3518,11 @@
 				"MINOR": "0",
 				"NAME": "UniversalAccessControl",
 				"PUBLISHER": "Apple",
-				"VERSION": "7.0"
+				"VERSION": "7.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2976,7 +3531,11 @@
 				"MINOR": "0",
 				"NAME": "Universal Control",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2985,7 +3544,11 @@
 				"MINOR": "0",
 				"NAME": "UnmountAssistantAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "5.0"
+				"VERSION": "5.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -2993,7 +3556,12 @@
 				"MAJOR": "82",
 				"NAME": "UserNotificationCenter",
 				"PUBLISHER": "Apple",
-				"VERSION": "82"
+				"VERSION": "82",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3001,7 +3569,12 @@
 				"MAJOR": "10",
 				"NAME": "VoiceOver",
 				"PUBLISHER": "Apple",
-				"VERSION": "10"
+				"VERSION": "10",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3010,7 +3583,11 @@
 				"MINOR": "0",
 				"NAME": "Wallpaper",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3019,7 +3596,11 @@
 				"MINOR": "0",
 				"NAME": "Watch Face Help",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3028,7 +3609,11 @@
 				"MINOR": "0",
 				"NAME": "WiFiAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3037,7 +3622,11 @@
 				"MINOR": "0",
 				"NAME": "WidgetKit Simulator",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3047,7 +3636,10 @@
 				"MINOR": "1",
 				"NAME": "WindowManager",
 				"PUBLISHER": "Apple",
-				"VERSION": "341.1.4"
+				"VERSION": "341.1.4",
+				"PATCH": "4",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3057,7 +3649,10 @@
 				"MINOR": "0",
 				"NAME": "WindowManagerShowDesktopEducation",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3066,7 +3661,11 @@
 				"MINOR": "0",
 				"NAME": "WorkoutAlert-Mac",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3075,7 +3674,11 @@
 				"MINOR": "0",
 				"NAME": "iCloud+",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3084,13 +3687,24 @@
 				"MINOR": "0",
 				"NAME": "iCloud",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
 				"INSTALLATION DATE": "10/29/25, 2:21 AM",
 				"NAME": "liquiddetectiond",
-				"PUBLISHER": "Apple"
+				"PUBLISHER": "Apple",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MAJOR": "",
+				"MINOR": "",
+				"VERSION": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3099,7 +3713,11 @@
 				"MINOR": "0",
 				"NAME": "loginwindow",
 				"PUBLISHER": "Apple",
-				"VERSION": "9.0"
+				"VERSION": "9.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3108,7 +3726,11 @@
 				"MAJOR": "362",
 				"NAME": "rcd",
 				"PUBLISHER": "Apple",
-				"VERSION": "362"
+				"VERSION": "362",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3117,7 +3739,11 @@
 				"MINOR": "0",
 				"NAME": "screencaptureui",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3126,7 +3752,11 @@
 				"MINOR": "1",
 				"NAME": "Passwords",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.1"
+				"VERSION": "2.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3135,7 +3765,11 @@
 				"MINOR": "0",
 				"NAME": "Phone",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3144,7 +3778,11 @@
 				"MINOR": "1",
 				"NAME": "Photo Booth",
 				"PUBLISHER": "Apple",
-				"VERSION": "13.1"
+				"VERSION": "13.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3153,7 +3791,11 @@
 				"MINOR": "0",
 				"NAME": "Photos",
 				"PUBLISHER": "Apple",
-				"VERSION": "11.0"
+				"VERSION": "11.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3162,7 +3804,11 @@
 				"MINOR": "1",
 				"NAME": "Podcasts",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.1.0"
+				"VERSION": "1.1.0",
+				"PATCH": "0",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3171,7 +3817,11 @@
 				"MINOR": "0",
 				"NAME": "Preview",
 				"PUBLISHER": "Apple",
-				"VERSION": "11.0"
+				"VERSION": "11.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3181,7 +3831,10 @@
 				"MINOR": "5",
 				"NAME": "QuickTime Player",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.5"
+				"VERSION": "10.5",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3190,7 +3843,11 @@
 				"MINOR": "0",
 				"NAME": "Reminders",
 				"PUBLISHER": "Apple",
-				"VERSION": "7.0"
+				"VERSION": "7.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3199,7 +3856,11 @@
 				"MINOR": "0",
 				"NAME": "Shortcuts",
 				"PUBLISHER": "Apple",
-				"VERSION": "7.0"
+				"VERSION": "7.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3208,7 +3869,11 @@
 				"MINOR": "0",
 				"NAME": "Siri",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3217,7 +3882,11 @@
 				"MINOR": "3",
 				"NAME": "Stickies",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.3"
+				"VERSION": "10.3",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3226,7 +3895,11 @@
 				"MINOR": "1",
 				"NAME": "Stocks",
 				"PUBLISHER": "Apple",
-				"VERSION": "8.1"
+				"VERSION": "8.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3235,7 +3908,11 @@
 				"MINOR": "0",
 				"NAME": "System Settings",
 				"PUBLISHER": "Apple",
-				"VERSION": "15.0"
+				"VERSION": "15.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3245,7 +3922,10 @@
 				"MINOR": "6",
 				"NAME": "TV",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.6.1"
+				"VERSION": "1.6.1",
+				"PATCH": "1",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3254,7 +3934,11 @@
 				"MINOR": "20",
 				"NAME": "TextEdit",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.20"
+				"VERSION": "1.20",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3263,7 +3947,11 @@
 				"MINOR": "3",
 				"NAME": "Time Machine",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.3"
+				"VERSION": "1.3",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3272,7 +3960,11 @@
 				"MINOR": "1",
 				"NAME": "Tips",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.1"
+				"VERSION": "26.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3281,7 +3973,11 @@
 				"MINOR": "14",
 				"NAME": "Activity Monitor",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.14"
+				"VERSION": "10.14",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3291,7 +3987,10 @@
 				"MINOR": "3",
 				"NAME": "AirPort Utility",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.3.9"
+				"VERSION": "6.3.9",
+				"PATCH": "9",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3301,7 +4000,10 @@
 				"MINOR": "7",
 				"NAME": "Audio MIDI Setup",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.7"
+				"VERSION": "3.7",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3311,7 +4013,10 @@
 				"MINOR": "0",
 				"NAME": "Bluetooth File Exchange",
 				"PUBLISHER": "Apple",
-				"VERSION": "9.0"
+				"VERSION": "9.0",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3320,7 +4025,11 @@
 				"MINOR": "1",
 				"NAME": "Boot Camp Assistant",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.1.0"
+				"VERSION": "6.1.0",
+				"PATCH": "0",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3329,7 +4038,11 @@
 				"MINOR": "2",
 				"NAME": "ColorSync Utility",
 				"PUBLISHER": "Apple",
-				"VERSION": "12.2.0"
+				"VERSION": "12.2.0",
+				"PATCH": "0",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3338,7 +4051,11 @@
 				"MINOR": "1",
 				"NAME": "Console",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.1"
+				"VERSION": "1.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3347,7 +4064,11 @@
 				"MINOR": "10",
 				"NAME": "Digital Colour Meter",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.10"
+				"VERSION": "6.10",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3356,7 +4077,11 @@
 				"MINOR": "7",
 				"NAME": "Disk Utility",
 				"PUBLISHER": "Apple",
-				"VERSION": "22.7"
+				"VERSION": "22.7",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3365,7 +4090,11 @@
 				"MINOR": "8",
 				"NAME": "Grapher",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.8"
+				"VERSION": "2.8",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3374,7 +4103,11 @@
 				"MINOR": "0",
 				"NAME": "Magnifier",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3383,7 +4116,11 @@
 				"MINOR": "1",
 				"NAME": "Migration Assistant",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.1"
+				"VERSION": "26.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3392,7 +4129,11 @@
 				"MINOR": "0",
 				"NAME": "Print Centre",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3401,7 +4142,11 @@
 				"MINOR": "1",
 				"NAME": "Screen Sharing",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.1"
+				"VERSION": "6.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3410,7 +4155,11 @@
 				"MINOR": "0",
 				"NAME": "Screenshot",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3419,7 +4168,11 @@
 				"MINOR": "11",
 				"NAME": "Script Editor",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.11"
+				"VERSION": "2.11",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3428,7 +4181,11 @@
 				"MINOR": "0",
 				"NAME": "System Information",
 				"PUBLISHER": "Apple",
-				"VERSION": "11.0"
+				"VERSION": "11.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3437,7 +4194,11 @@
 				"MINOR": "15",
 				"NAME": "Terminal",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.15"
+				"VERSION": "2.15",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3445,7 +4206,12 @@
 				"MAJOR": "10",
 				"NAME": "VoiceOver Utility",
 				"PUBLISHER": "Apple",
-				"VERSION": "10"
+				"VERSION": "10",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3454,7 +4220,11 @@
 				"MINOR": "2",
 				"NAME": "Voice Memos",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.2"
+				"VERSION": "3.2",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3463,7 +4233,11 @@
 				"MINOR": "0",
 				"NAME": "Weather",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.0"
+				"VERSION": "6.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3472,7 +4246,11 @@
 				"MINOR": "5",
 				"NAME": "iPhone Mirroring",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.5"
+				"VERSION": "1.5",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3481,7 +4259,11 @@
 				"MINOR": "0",
 				"NAME": "About This Mac",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3490,7 +4272,11 @@
 				"MINOR": "15",
 				"NAME": "Archive Utility",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.15"
+				"VERSION": "10.15",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3499,7 +4285,11 @@
 				"MINOR": "0",
 				"NAME": "DVD Player",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.0"
+				"VERSION": "6.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3508,7 +4298,11 @@
 				"MINOR": "0",
 				"NAME": "Desk View",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.0"
+				"VERSION": "2.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3517,7 +4311,11 @@
 				"MINOR": "0",
 				"NAME": "Directory Utility",
 				"PUBLISHER": "Apple",
-				"VERSION": "7.0"
+				"VERSION": "7.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3526,7 +4324,11 @@
 				"MINOR": "0",
 				"NAME": "Expansion Slot Utility",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.0"
+				"VERSION": "2.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3535,7 +4337,11 @@
 				"MINOR": "1",
 				"NAME": "Feedback Assistant",
 				"PUBLISHER": "Apple",
-				"VERSION": "5.1"
+				"VERSION": "5.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3544,7 +4350,11 @@
 				"MINOR": "200",
 				"NAME": "PluginIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.200"
+				"VERSION": "26.200",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3553,7 +4363,11 @@
 				"MINOR": "0",
 				"NAME": "PressAndHold",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3561,7 +4375,12 @@
 				"MAJOR": "104",
 				"NAME": "SCIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "104"
+				"VERSION": "104",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3569,7 +4388,12 @@
 				"MAJOR": "104",
 				"NAME": "TCIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "104"
+				"VERSION": "104",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3577,7 +4401,12 @@
 				"MAJOR": "104",
 				"NAME": "TYIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "104"
+				"VERSION": "104",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3587,7 +4416,10 @@
 				"MINOR": "6",
 				"NAME": "TamilIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.6"
+				"VERSION": "1.6",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3596,7 +4428,11 @@
 				"MINOR": "0",
 				"NAME": "TrackpadIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3605,7 +4441,11 @@
 				"MINOR": "0",
 				"NAME": "TransliterationIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3614,7 +4454,11 @@
 				"MINOR": "0",
 				"NAME": "VietnameseIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3623,7 +4467,11 @@
 				"MINOR": "0",
 				"NAME": "ShortcutDroplet",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3632,13 +4480,24 @@
 				"MINOR": "0",
 				"NAME": "Shortcuts Events",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
 				"INSTALLATION DATE": "10/29/25, 2:21 AM",
 				"NAME": "ShortcutsActions",
-				"PUBLISHER": "Apple"
+				"PUBLISHER": "Apple",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MAJOR": "",
+				"MINOR": "",
+				"VERSION": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3647,7 +4506,11 @@
 				"MINOR": "11",
 				"NAME": "Siri",
 				"PUBLISHER": "Apple",
-				"VERSION": "3505.11.1"
+				"VERSION": "3505.11.1",
+				"PATCH": "1",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3656,7 +4519,11 @@
 				"MAJOR": "6",
 				"NAME": "Software Update",
 				"PUBLISHER": "Apple",
-				"VERSION": "6"
+				"VERSION": "6",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3665,7 +4532,11 @@
 				"MINOR": "0",
 				"NAME": "SpacesTouchBarAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3674,7 +4545,11 @@
 				"MINOR": "0",
 				"NAME": "Spotlight",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3684,7 +4559,10 @@
 				"MINOR": "0",
 				"NAME": "StageManagerOnboarding",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3693,7 +4571,11 @@
 				"MINOR": "3",
 				"NAME": "System Events",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.3.6"
+				"VERSION": "1.3.6",
+				"PATCH": "6",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3702,7 +4584,11 @@
 				"MINOR": "0",
 				"NAME": "SystemIntents",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3710,7 +4596,12 @@
 				"MAJOR": "1",
 				"NAME": "Script Menu",
 				"PUBLISHER": "Apple",
-				"VERSION": "1"
+				"VERSION": "1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3719,7 +4610,11 @@
 				"MINOR": "0",
 				"NAME": "ScriptMonitor",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0.1"
+				"VERSION": "1.0.1",
+				"PATCH": "1",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3728,7 +4623,11 @@
 				"MINOR": "10",
 				"NAME": "Setup Assistant",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.10"
+				"VERSION": "10.10",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3737,7 +4636,11 @@
 				"MINOR": "0",
 				"NAME": "AOSUIPrefPaneLauncher",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3746,7 +4649,11 @@
 				"MINOR": "10",
 				"NAME": "AVB Configuration",
 				"PUBLISHER": "Apple",
-				"VERSION": "1400.10"
+				"VERSION": "1400.10",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3755,7 +4662,11 @@
 				"MINOR": "0",
 				"NAME": "Accessibility Reader",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3764,7 +4675,11 @@
 				"MINOR": "0",
 				"NAME": "AccessibilityUIServer",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3772,7 +4687,12 @@
 				"MAJOR": "607",
 				"NAME": "AddPrinter",
 				"PUBLISHER": "Apple",
-				"VERSION": "607"
+				"VERSION": "607",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3781,7 +4701,11 @@
 				"MINOR": "0",
 				"NAME": "AddressBookUrlForwarder",
 				"PUBLISHER": "Apple",
-				"VERSION": "14.0"
+				"VERSION": "14.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3790,7 +4714,11 @@
 				"MINOR": "0",
 				"NAME": "AirPlayUIAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.0"
+				"VERSION": "2.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3800,7 +4728,10 @@
 				"MINOR": "2",
 				"NAME": "AirPort Base Station Agent",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.2.1"
+				"VERSION": "2.2.1",
+				"PATCH": "1",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3809,7 +4740,11 @@
 				"MINOR": "0",
 				"NAME": "Apple Diagnostics",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3818,7 +4753,11 @@
 				"MINOR": "1",
 				"NAME": "AppleScript Utility",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.1.2"
+				"VERSION": "1.1.2",
+				"PATCH": "2",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3827,7 +4766,11 @@
 				"MINOR": "3",
 				"NAME": "Automator Application Stub",
 				"PUBLISHER": "Unknown",
-				"VERSION": "1.3"
+				"VERSION": "1.3",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3836,7 +4779,11 @@
 				"MINOR": "10",
 				"NAME": "Automator Installer",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.10"
+				"VERSION": "2.10",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3845,7 +4792,11 @@
 				"MINOR": "0",
 				"NAME": "Batteries",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3855,7 +4806,10 @@
 				"MINOR": "0",
 				"NAME": "Bluetooth Setup Assistant",
 				"PUBLISHER": "Apple",
-				"VERSION": "9.0"
+				"VERSION": "9.0",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3865,7 +4819,10 @@
 				"MINOR": "0",
 				"NAME": "BluetoothUIServer",
 				"PUBLISHER": "Apple",
-				"VERSION": "9.0"
+				"VERSION": "9.0",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3874,7 +4831,11 @@
 				"MINOR": "0",
 				"NAME": "BluetoothUIService",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3883,7 +4844,11 @@
 				"MINOR": "0",
 				"NAME": "CalendarFileHandler",
 				"PUBLISHER": "Apple",
-				"VERSION": "8.0"
+				"VERSION": "8.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3892,7 +4857,11 @@
 				"MINOR": "0",
 				"NAME": "Captive Network Assistant",
 				"PUBLISHER": "Apple",
-				"VERSION": "5.0"
+				"VERSION": "5.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3901,7 +4870,11 @@
 				"MINOR": "0",
 				"NAME": "Certificate Assistant",
 				"PUBLISHER": "Apple",
-				"VERSION": "5.0"
+				"VERSION": "5.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3910,7 +4883,11 @@
 				"MINOR": "0",
 				"NAME": "Control Centre",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3919,7 +4896,11 @@
 				"MINOR": "0",
 				"NAME": "ControlStrip",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3928,7 +4909,11 @@
 				"MINOR": "0",
 				"NAME": "ClassroomStudentMenuExtra",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3938,7 +4923,10 @@
 				"MINOR": "19",
 				"NAME": "Display Calibrator",
 				"PUBLISHER": "Apple",
-				"VERSION": "4.19"
+				"VERSION": "4.19",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3947,7 +4935,11 @@
 				"MINOR": "0",
 				"NAME": "IMTransferAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.0"
+				"VERSION": "10.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3956,7 +4948,11 @@
 				"MINOR": "0",
 				"NAME": "AutoFillPanelService",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3965,7 +4961,11 @@
 				"MINOR": "0",
 				"NAME": "AutomationModeUI",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3974,7 +4974,11 @@
 				"MINOR": "0",
 				"NAME": "AXVisualSupportAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3983,7 +4987,11 @@
 				"MINOR": "0",
 				"NAME": "Accessibility Tutorial",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -3992,7 +5000,11 @@
 				"MINOR": "0",
 				"NAME": "DFRHUD",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4001,7 +5013,11 @@
 				"MINOR": "0",
 				"NAME": "universalAccessAuthWarn",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4010,7 +5026,11 @@
 				"MINOR": "07",
 				"NAME": "AOSAlertManager",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.07"
+				"VERSION": "1.07",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4019,7 +5039,11 @@
 				"MINOR": "07",
 				"NAME": "AOSHeartbeat",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.07"
+				"VERSION": "1.07",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4028,7 +5052,11 @@
 				"MINOR": "07",
 				"NAME": "AOSPushRelay",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.07"
+				"VERSION": "1.07",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4037,7 +5065,11 @@
 				"MINOR": "1",
 				"NAME": "FindMyMacMessenger",
 				"PUBLISHER": "Apple",
-				"VERSION": "4.1"
+				"VERSION": "4.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4046,7 +5078,11 @@
 				"MINOR": "1",
 				"NAME": "UASharedPasteboardProgressUI",
 				"PUBLISHER": "Apple",
-				"VERSION": "54.1"
+				"VERSION": "54.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4054,7 +5090,12 @@
 				"MAJOR": "104",
 				"NAME": "CIMFindInputCodeTool",
 				"PUBLISHER": "Apple",
-				"VERSION": "104"
+				"VERSION": "104",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4063,7 +5104,11 @@
 				"MINOR": "0",
 				"NAME": "identityservicesd",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.0"
+				"VERSION": "10.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4072,7 +5117,11 @@
 				"MINOR": "0",
 				"NAME": "IDSRemoteURLConnectionAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.0"
+				"VERSION": "10.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4081,7 +5130,11 @@
 				"MINOR": "0",
 				"NAME": "Calibration Assistant",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4090,7 +5143,11 @@
 				"MINOR": "0",
 				"NAME": "iCloudUserNotificationsd",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4100,7 +5157,10 @@
 				"MINOR": "1",
 				"NAME": "Build Web Page",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.1"
+				"VERSION": "10.1",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4110,7 +5170,10 @@
 				"MINOR": "1",
 				"NAME": "MakePDF",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.1"
+				"VERSION": "10.1",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4118,7 +5181,12 @@
 				"MAJOR": "18",
 				"NAME": "AirScanScanner",
 				"PUBLISHER": "Apple",
-				"VERSION": "18"
+				"VERSION": "18",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4127,7 +5195,11 @@
 				"MINOR": "1",
 				"NAME": "50onPaletteServer",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.1.0"
+				"VERSION": "1.1.0",
+				"PATCH": "0",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4136,7 +5208,11 @@
 				"MINOR": "0",
 				"NAME": "AinuIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4145,7 +5221,11 @@
 				"MINOR": "0",
 				"NAME": "Assistive Control",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.0"
+				"VERSION": "2.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4154,7 +5234,11 @@
 				"MINOR": "0",
 				"NAME": "CharacterPalette",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.0.1"
+				"VERSION": "2.0.1",
+				"PATCH": "1",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4163,7 +5247,11 @@
 				"MINOR": "2",
 				"NAME": "Dictation",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.2.41.5"
+				"VERSION": "6.2.41.5",
+				"PATCH": "41",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4172,7 +5260,11 @@
 				"MINOR": "0",
 				"NAME": "EmojiFunctionRowIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4181,7 +5273,11 @@
 				"MINOR": "3",
 				"NAME": "JapaneseIM-KanaTyping",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.3"
+				"VERSION": "6.3",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4190,7 +5286,11 @@
 				"MINOR": "3",
 				"NAME": "JapaneseIM-RomajiTyping",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.3"
+				"VERSION": "6.3",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4199,7 +5299,11 @@
 				"MINOR": "0",
 				"NAME": "KoreanIM",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4208,7 +5312,11 @@
 				"MINOR": "0",
 				"NAME": "Live Captions",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4217,7 +5325,11 @@
 				"MINOR": "0",
 				"NAME": "LiveSpeech",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4226,7 +5338,11 @@
 				"MINOR": "0",
 				"NAME": "imagent",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.0"
+				"VERSION": "10.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4235,7 +5351,11 @@
 				"MINOR": "0",
 				"NAME": "eaptlstrust",
 				"PUBLISHER": "Apple",
-				"VERSION": "13.0"
+				"VERSION": "13.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4244,7 +5364,11 @@
 				"MINOR": "0",
 				"NAME": "storeuid",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4252,7 +5376,12 @@
 				"MAJOR": "10",
 				"NAME": "VoiceOver Quickstart",
 				"PUBLISHER": "Apple",
-				"VERSION": "10"
+				"VERSION": "10",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4260,7 +5389,12 @@
 				"MAJOR": "10",
 				"NAME": "ScreenReaderUIServer",
 				"PUBLISHER": "Apple",
-				"VERSION": "10"
+				"VERSION": "10",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4269,7 +5403,11 @@
 				"MINOR": "0",
 				"NAME": "Speech Downloader",
 				"PUBLISHER": "Apple",
-				"VERSION": "9.0.78"
+				"VERSION": "9.0.78",
+				"PATCH": "78",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4278,7 +5416,11 @@
 				"MINOR": "0",
 				"NAME": "SpeechRecognitionServer",
 				"PUBLISHER": "Apple",
-				"VERSION": "9.0.78"
+				"VERSION": "9.0.78",
+				"PATCH": "78",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4288,7 +5430,10 @@
 				"MINOR": "1",
 				"NAME": "Conflict Resolver",
 				"PUBLISHER": "Apple",
-				"VERSION": "8.1"
+				"VERSION": "8.1",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4298,7 +5443,10 @@
 				"MINOR": "1",
 				"NAME": "syncuid",
 				"PUBLISHER": "Apple",
-				"VERSION": "8.1"
+				"VERSION": "8.1",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4307,7 +5455,11 @@
 				"MINOR": "0",
 				"NAME": "privatecloudcomputed",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4317,7 +5469,10 @@
 				"MINOR": "1",
 				"NAME": "ParentalControls",
 				"PUBLISHER": "Apple",
-				"VERSION": "4.1"
+				"VERSION": "4.1",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4326,7 +5481,11 @@
 				"MINOR": "0",
 				"NAME": "FeedbackRemoteView",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4335,7 +5494,11 @@
 				"MINOR": "0",
 				"NAME": "AppSSOAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4344,7 +5507,11 @@
 				"MINOR": "0",
 				"NAME": "KerberosMenuExtra",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4353,7 +5520,11 @@
 				"MINOR": "0",
 				"NAME": "FollowUpUI",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4362,7 +5533,11 @@
 				"MINOR": "0",
 				"NAME": "iCloud Drive",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4371,7 +5546,11 @@
 				"MINOR": "0",
 				"NAME": "STMUIHelper",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4380,7 +5559,11 @@
 				"MINOR": "0",
 				"NAME": "nbagent",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4388,7 +5571,12 @@
 				"MAJOR": "680",
 				"NAME": "DiskImages UI Agent",
 				"PUBLISHER": "Apple",
-				"VERSION": "680"
+				"VERSION": "680",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4397,7 +5585,11 @@
 				"MINOR": "0",
 				"NAME": "AskPermissionUI",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4406,7 +5598,11 @@
 				"MINOR": "0",
 				"NAME": "AMSEngagementViewService",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4415,7 +5611,11 @@
 				"MINOR": "0",
 				"NAME": "IMAutomaticHistoryDeletionAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "10.0"
+				"VERSION": "10.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4424,7 +5624,11 @@
 				"MINOR": "0",
 				"NAME": "AquaAppearanceHelper",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4433,7 +5637,11 @@
 				"MINOR": "0",
 				"NAME": "sociallayerd",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4442,7 +5650,11 @@
 				"MINOR": "0",
 				"NAME": "SoftwareUpdateNotificationManager",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4451,7 +5663,11 @@
 				"MINOR": "0",
 				"NAME": "BackgroundTaskManagementAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4460,7 +5676,11 @@
 				"MINOR": "0",
 				"NAME": "AccessibilityVisualsAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4469,7 +5689,11 @@
 				"MINOR": "0",
 				"NAME": "qlmanage",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4479,7 +5703,10 @@
 				"MINOR": "0",
 				"NAME": "quicklookd",
 				"PUBLISHER": "Apple",
-				"VERSION": "5.0"
+				"VERSION": "5.0",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4488,7 +5715,11 @@
 				"MINOR": "0",
 				"NAME": "Quick Look Simulator",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4498,7 +5729,10 @@
 				"MINOR": "0",
 				"NAME": "QuickLookUIHelper",
 				"PUBLISHER": "Apple",
-				"VERSION": "5.0"
+				"VERSION": "5.0",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4508,7 +5742,10 @@
 				"MINOR": "0",
 				"NAME": "FontRegistryUIAgent",
 				"PUBLISHER": "Apple",
-				"VERSION": "81.0"
+				"VERSION": "81.0",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4518,7 +5755,10 @@
 				"MINOR": "2",
 				"NAME": "System Speech",
 				"PUBLISHER": "Apple",
-				"VERSION": "9.2.22"
+				"VERSION": "9.2.22",
+				"PATCH": "22",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4527,7 +5767,11 @@
 				"MINOR": "0",
 				"NAME": "SmartCard Pairing",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4536,7 +5780,11 @@
 				"MINOR": "0",
 				"NAME": "AddressBookSync",
 				"PUBLISHER": "Apple",
-				"VERSION": "14.0"
+				"VERSION": "14.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4545,7 +5793,11 @@
 				"MINOR": "0",
 				"NAME": "ABAssistantService",
 				"PUBLISHER": "Apple",
-				"VERSION": "14.0"
+				"VERSION": "14.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4554,7 +5806,11 @@
 				"MINOR": "0",
 				"NAME": "AddressBookManager",
 				"PUBLISHER": "Apple",
-				"VERSION": "14.0"
+				"VERSION": "14.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4563,7 +5819,11 @@
 				"MINOR": "0",
 				"NAME": "AddressBookSourceSync",
 				"PUBLISHER": "Apple",
-				"VERSION": "14.0"
+				"VERSION": "14.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4573,7 +5833,10 @@
 				"MINOR": "5",
 				"NAME": "Wish",
 				"PUBLISHER": "Apple",
-				"VERSION": "8.5.9"
+				"VERSION": "8.5.9",
+				"PATCH": "9",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4583,7 +5846,10 @@
 				"MINOR": "1",
 				"NAME": "SyncServer",
 				"PUBLISHER": "Apple",
-				"VERSION": "8.1"
+				"VERSION": "8.1",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4592,7 +5858,11 @@
 				"MINOR": "0",
 				"NAME": "CinematicFramingOnboardingUI",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4601,7 +5871,11 @@
 				"MINOR": "0",
 				"NAME": "ContinuityCaptureOnboardingUI",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4610,7 +5884,11 @@
 				"MINOR": "0",
 				"NAME": "LinkedNotesUIService",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4619,7 +5897,11 @@
 				"MINOR": "4",
 				"NAME": "AppleSpell",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.4"
+				"VERSION": "2.4",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4629,7 +5911,10 @@
 				"MINOR": "1",
 				"NAME": "ChineseTextConverterService",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.1"
+				"VERSION": "2.1",
+				"PATCH": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4638,7 +5923,11 @@
 				"MINOR": "0",
 				"NAME": "OpenSpell",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4648,7 +5937,10 @@
 				"MINOR": "2",
 				"NAME": "SpeechService",
 				"PUBLISHER": "Apple",
-				"VERSION": "9.2.22"
+				"VERSION": "9.2.22",
+				"PATCH": "22",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4657,7 +5949,11 @@
 				"MINOR": "0",
 				"NAME": "Spotlight",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.0"
+				"VERSION": "3.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4666,7 +5962,11 @@
 				"MINOR": "0",
 				"NAME": "Summary Service",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.0"
+				"VERSION": "2.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
@@ -4676,7 +5976,10 @@
 				"MINOR": "11",
 				"NAME": "IDLE",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "3.11.8"
+				"VERSION": "3.11.8",
+				"PATCH": "8",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4686,7 +5989,10 @@
 				"MINOR": "11",
 				"NAME": "Python Launcher",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "3.11.8"
+				"VERSION": "3.11.8",
+				"PATCH": "8",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4696,7 +6002,10 @@
 				"MINOR": "4",
 				"NAME": "GarageBand",
 				"PUBLISHER": "App Store",
-				"VERSION": "10.4.8"
+				"VERSION": "10.4.8",
+				"PATCH": "8",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4705,7 +6014,11 @@
 				"MINOR": "3",
 				"NAME": "iMovie",
 				"PUBLISHER": "App Store",
-				"VERSION": "10.3.6"
+				"VERSION": "10.3.6",
+				"PATCH": "6",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4714,7 +6027,11 @@
 				"MINOR": "1",
 				"NAME": "Pages",
 				"PUBLISHER": "App Store",
-				"VERSION": "13.1"
+				"VERSION": "13.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4723,7 +6040,11 @@
 				"MINOR": "1",
 				"NAME": "Keynote",
 				"PUBLISHER": "App Store",
-				"VERSION": "13.1"
+				"VERSION": "13.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4732,13 +6053,24 @@
 				"MINOR": "1",
 				"NAME": "Numbers",
 				"PUBLISHER": "App Store",
-				"VERSION": "13.1"
+				"VERSION": "13.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
 				"INSTALLATION DATE": "12/4/23, 9:37 AM",
 				"NAME": "group.is.workflow",
-				"PUBLISHER": "Unknown"
+				"PUBLISHER": "Unknown",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MAJOR": "",
+				"MINOR": "",
+				"VERSION": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4747,7 +6079,11 @@
 				"MINOR": "93",
 				"NAME": "MRT",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.93"
+				"VERSION": "1.93",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4755,13 +6091,25 @@
 				"MAJOR": "156",
 				"NAME": "XProtect",
 				"PUBLISHER": "Apple",
-				"VERSION": "156"
+				"VERSION": "156",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
 				"INSTALLATION DATE": "12/4/23, 9:41 AM",
 				"NAME": "com.apple.ctcategories",
-				"PUBLISHER": "Unknown"
+				"PUBLISHER": "Unknown",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MAJOR": "",
+				"MINOR": "",
+				"VERSION": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
@@ -4770,7 +6118,11 @@
 				"MINOR": "0",
 				"NAME": "Recursive File Processing Droplet",
 				"PUBLISHER": "Unknown",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
@@ -4779,7 +6131,11 @@
 				"MINOR": "0",
 				"NAME": "Droplet with Settable Properties",
 				"PUBLISHER": "Unknown",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
@@ -4788,7 +6144,11 @@
 				"MINOR": "0",
 				"NAME": "Recursive Image File Processing Droplet",
 				"PUBLISHER": "Unknown",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4797,7 +6157,11 @@
 				"MINOR": "0",
 				"NAME": "Cocoa-AppleScript Applet",
 				"PUBLISHER": "Unknown",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -4806,7 +6170,11 @@
 				"MINOR": "10",
 				"NAME": "OCSNG",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.10.3"
+				"VERSION": "2.10.3",
+				"PATCH": "3",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4815,7 +6183,11 @@
 				"MINOR": "0",
 				"NAME": "AppleMobileSync",
 				"PUBLISHER": "Apple",
-				"VERSION": "5.0"
+				"VERSION": "5.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4823,7 +6195,12 @@
 				"MAJOR": "607",
 				"NAME": "AirScanLegacyDiscovery",
 				"PUBLISHER": "Apple",
-				"VERSION": "607"
+				"VERSION": "607",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MINOR": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -4832,7 +6209,11 @@
 				"MINOR": "1",
 				"NAME": "pinentry-mac",
 				"PUBLISHER": "Unknown",
-				"VERSION": "1.1.1.1"
+				"VERSION": "1.1.1.1",
+				"PATCH": "1",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -4841,7 +6222,11 @@
 				"MINOR": "10",
 				"NAME": "OCSNG",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.10.1"
+				"VERSION": "2.10.1",
+				"PATCH": "1",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Apple Silicon",
@@ -4850,25 +6235,50 @@
 				"MINOR": "1",
 				"NAME": "ocs_macosx_agent_packager",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.1"
+				"VERSION": "2.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
 				"INSTALLATION DATE": "2/27/24, 3:34 PM",
 				"NAME": "com",
-				"PUBLISHER": "Unknown"
+				"PUBLISHER": "Unknown",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MAJOR": "",
+				"MINOR": "",
+				"VERSION": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
 				"INSTALLATION DATE": "2/27/24, 5:01 PM",
 				"NAME": "org.eclipse",
-				"PUBLISHER": "Unknown"
+				"PUBLISHER": "Unknown",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MAJOR": "",
+				"MINOR": "",
+				"VERSION": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
 				"INSTALLATION DATE": "2/27/24, 5:01 PM",
 				"NAME": "org.eclipse",
-				"PUBLISHER": "Unknown"
+				"PUBLISHER": "Unknown",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MAJOR": "",
+				"MINOR": "",
+				"VERSION": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -4877,7 +6287,11 @@
 				"MINOR": "10",
 				"NAME": "OCSNG",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.10.4"
+				"VERSION": "2.10.4",
+				"PATCH": "4",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4887,7 +6301,10 @@
 				"MINOR": "12",
 				"NAME": "Python",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "3.12.2"
+				"VERSION": "3.12.2",
+				"PATCH": "2",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
@@ -4897,7 +6314,10 @@
 				"MINOR": "12",
 				"NAME": "IDLE",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "3.12.2"
+				"VERSION": "3.12.2",
+				"PATCH": "2",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4907,7 +6327,10 @@
 				"MINOR": "12",
 				"NAME": "Python Launcher",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "3.12.2"
+				"VERSION": "3.12.2",
+				"PATCH": "2",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4917,7 +6340,10 @@
 				"MINOR": "0",
 				"NAME": "Firefox",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "143.0.4"
+				"VERSION": "143.0.4",
+				"PATCH": "4",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "iOS",
@@ -4926,13 +6352,24 @@
 				"MINOR": "4",
 				"NAME": "GitHub Desktop",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "3.4.2"
+				"VERSION": "3.4.2",
+				"PATCH": "2",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
 				"INSTALLATION DATE": "4/4/25, 10:53 AM",
 				"NAME": "GitHub Desktop",
-				"PUBLISHER": "Unknown"
+				"PUBLISHER": "Unknown",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MAJOR": "",
+				"MINOR": "",
+				"VERSION": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -4941,7 +6378,11 @@
 				"MINOR": "1",
 				"NAME": "ocs_macosx_agent_packager",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.1"
+				"VERSION": "2.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "32-bit (Unsupported)",
@@ -4950,7 +6391,11 @@
 				"MINOR": "3",
 				"NAME": "Iceberg",
 				"PUBLISHER": "Unknown",
-				"VERSION": "1.3.1"
+				"VERSION": "1.3.1",
+				"PATCH": "1",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "iOS",
@@ -4959,7 +6404,11 @@
 				"MINOR": "4",
 				"NAME": "GitHub Desktop",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "3.4.2"
+				"VERSION": "3.4.2",
+				"PATCH": "2",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Apple Silicon",
@@ -4968,7 +6417,11 @@
 				"MINOR": "0",
 				"NAME": "test",
 				"PUBLISHER": "Unknown",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -4977,7 +6430,11 @@
 				"MINOR": "10",
 				"NAME": "OCSNG",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.10.2"
+				"VERSION": "2.10.2",
+				"PATCH": "2",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -4986,7 +6443,11 @@
 				"MINOR": "1",
 				"NAME": "Insomnia",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "9.1.1"
+				"VERSION": "9.1.1",
+				"PATCH": "1",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -4995,7 +6456,11 @@
 				"MINOR": "10",
 				"NAME": "OCSNG",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.10.4"
+				"VERSION": "2.10.4",
+				"PATCH": "4",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -5004,7 +6469,11 @@
 				"MINOR": "10",
 				"NAME": "OCSNG",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.10.4"
+				"VERSION": "2.10.4",
+				"PATCH": "4",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5013,7 +6482,11 @@
 				"MINOR": "2",
 				"NAME": "Xcode",
 				"PUBLISHER": "App Store",
-				"VERSION": "26.2"
+				"VERSION": "26.2",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5022,7 +6495,11 @@
 				"MINOR": "0",
 				"NAME": "Simulator",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.0"
+				"VERSION": "26.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5031,7 +6508,11 @@
 				"MINOR": "2",
 				"NAME": "Create ML",
 				"PUBLISHER": "Apple",
-				"VERSION": "6.2"
+				"VERSION": "6.2",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5040,7 +6521,11 @@
 				"MINOR": "2",
 				"NAME": "Instruments",
 				"PUBLISHER": "Apple",
-				"VERSION": "26.2"
+				"VERSION": "26.2",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5049,7 +6534,11 @@
 				"MINOR": "11",
 				"NAME": "FileMerge",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.11"
+				"VERSION": "2.11",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5058,7 +6547,11 @@
 				"MINOR": "2",
 				"NAME": "Icon Composer",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.2"
+				"VERSION": "1.2",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5067,7 +6560,11 @@
 				"MINOR": "0",
 				"NAME": "Reality Composer Pro",
 				"PUBLISHER": "Apple",
-				"VERSION": "2.0"
+				"VERSION": "2.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5076,7 +6573,11 @@
 				"MINOR": "0",
 				"NAME": "Accessibility Inspector",
 				"PUBLISHER": "Apple",
-				"VERSION": "5.0"
+				"VERSION": "5.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5085,7 +6586,11 @@
 				"MINOR": "0",
 				"NAME": "Tunnelblick",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "4.0.1 (build 5971)"
+				"VERSION": "4.0.1 (build 5971)",
+				"PATCH": "1",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -5094,7 +6599,11 @@
 				"MINOR": "1",
 				"NAME": "ocs_macosx_agent_packager",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.1"
+				"VERSION": "2.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -5103,7 +6612,11 @@
 				"MINOR": "1",
 				"NAME": "ocs_macosx_agent_packager",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.1"
+				"VERSION": "2.1",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -5112,7 +6625,11 @@
 				"MINOR": "10",
 				"NAME": "OCSNG",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.10.3"
+				"VERSION": "2.10.3",
+				"PATCH": "3",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Apple Silicon",
@@ -5121,7 +6638,11 @@
 				"MINOR": "0",
 				"NAME": "OCS Inventory Agent",
 				"PUBLISHER": "Unknown",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5130,13 +6651,24 @@
 				"MINOR": "2",
 				"NAME": "Packages",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "1.2.11"
+				"VERSION": "1.2.11",
+				"PATCH": "11",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Other",
 				"INSTALLATION DATE": "6/18/24, 10:01 AM",
 				"NAME": "NewApp",
-				"PUBLISHER": "Unknown"
+				"PUBLISHER": "Unknown",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": "",
+				"MAJOR": "",
+				"MINOR": "",
+				"VERSION": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5146,7 +6678,10 @@
 				"MINOR": "9",
 				"NAME": "Python",
 				"PUBLISHER": "Apple",
-				"VERSION": "3.9.6"
+				"VERSION": "3.9.6",
+				"PATCH": "6",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5155,7 +6690,11 @@
 				"MINOR": "0",
 				"NAME": "AppleMobileDeviceHelper",
 				"PUBLISHER": "Apple",
-				"VERSION": "5.0"
+				"VERSION": "5.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5164,7 +6703,11 @@
 				"MINOR": "0",
 				"NAME": "MobileDeviceUpdater",
 				"PUBLISHER": "Apple",
-				"VERSION": "1.0"
+				"VERSION": "1.0",
+				"PATCH": "",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5173,7 +6716,11 @@
 				"MINOR": "106",
 				"NAME": "Visual Studio Code-3",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "1.106.2"
+				"VERSION": "1.106.2",
+				"PATCH": "2",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Universal",
@@ -5183,7 +6730,10 @@
 				"MINOR": "11",
 				"NAME": "Python",
 				"PUBLISHER": "Identified Developer",
-				"VERSION": "3.11.8"
+				"VERSION": "3.11.8",
+				"PATCH": "8",
+				"FILE SIZE": "",
+				"FROM": ""
 			},
 			{
 				"ARCHITECTURE": "Intel",
@@ -5192,7 +6742,11 @@
 				"MINOR": "10",
 				"NAME": "OCSNG",
 				"PUBLISHER": "Unknown",
-				"VERSION": "2.10.2"
+				"VERSION": "2.10.2",
+				"PATCH": "2",
+				"COMMENTS": "",
+				"FILE SIZE": "",
+				"FROM": ""
 			}
 		],
 		"SOUNDS": [
@@ -5205,6 +6759,12 @@
 		"STORAGES": [],
 		"USB DEVICES": [],
 		"VIDEOS": [],
-		"VIRTUAL MACHINES": []
+		"VIRTUAL MACHINES": [],
+		"OPERATING SYSTEM": [
+			{
+				"OS NAME": "macOS",
+				"OS VERSION": "12.3"
+			}
+		]
 	}
 }
