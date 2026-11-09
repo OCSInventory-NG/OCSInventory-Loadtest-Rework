@@ -524,8 +524,9 @@
 				"GUID": "89a3e6e4",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": "",
-				"MINOR VERSION": ""
+				"MAJOR": "",
+				"MINOR": "",
+				"PATCH": "13"
 			},
 			{
 				"NAME": "Inno Setup version 6.4.2",
@@ -538,8 +539,9 @@
 				"GUID": "Inno Setup 6_is1",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "2025/04/16",
-				"MAJOR VERSION": 6,
-				"MINOR VERSION": 4
+				"MAJOR": 6,
+				"MINOR": 4,
+				"PATCH": "2"
 			},
 			{
 				"NAME": "Microsoft Edge",
@@ -552,8 +554,9 @@
 				"GUID": "Microsoft Edge",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "2025/09/09",
-				"MAJOR VERSION": 3485,
-				"MINOR VERSION": 54
+				"MAJOR": 3485,
+				"MINOR": 54,
+				"PATCH": "3485"
 			},
 			{
 				"NAME": "Nullsoft Install System",
@@ -566,8 +569,9 @@
 				"GUID": "NSIS",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 3,
-				"MINOR VERSION": 2
+				"MAJOR": 3,
+				"MINOR": 2,
+				"PATCH": "1"
 			},
 			{
 				"NAME": "Microsoft Visual C++ 2015-2022 Redistributable (x86) - 14.44.35211",
@@ -580,8 +584,9 @@
 				"GUID": "{0b5169e3-39da-4313-808e-1f9c0407f3bf}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 14,
-				"MINOR VERSION": 44
+				"MAJOR": 14,
+				"MINOR": 44,
+				"PATCH": "35211"
 			},
 			{
 				"NAME": "vs_CoreEditorFonts",
@@ -594,8 +599,9 @@
 				"GUID": "{1851460E-0E63-4117-B5BA-25A2F045801B}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": 17,
-				"MINOR VERSION": 7
+				"MAJOR": 17,
+				"MINOR": 7,
+				"PATCH": "40001"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -608,8 +614,9 @@
 				"GUID": "{1F2D665B-6D0E-4523-9246-D7E11821835E}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/06",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -622,8 +629,9 @@
 				"GUID": "{1F4FEE68-A546-44AA-873F-E24801835AA7}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/06",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "WixEdit",
@@ -636,8 +644,9 @@
 				"GUID": "{208AA18E-7196-4A39-8385-EF8B9020A31A}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/22",
-				"MAJOR VERSION": 0,
-				"MINOR VERSION": 8
+				"MAJOR": 0,
+				"MINOR": 8,
+				"PATCH": "2712"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -650,8 +659,9 @@
 				"GUID": "{29D91E06-21DF-4A27-8B64-8D0CF71EC956}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "Dell SupportAssist OS Recovery Plugin for Dell Update",
@@ -664,8 +674,9 @@
 				"GUID": "{2b5a1544-c837-4b31-acb8-cb096c96013f}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 5,
-				"MINOR VERSION": 5
+				"MAJOR": 5,
+				"MINOR": 5,
+				"PATCH": "13"
 			},
 			{
 				"NAME": "Windows Software Development Kit - Windows 10.0.26100.4654",
@@ -678,8 +689,9 @@
 				"GUID": "{2c1d2274-0b9c-437b-8937-60ed881f6678}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 10,
-				"MINOR VERSION": 1
+				"MAJOR": 10,
+				"MINOR": 1,
+				"PATCH": "26100"
 			},
 			{
 				"NAME": "WiX Toolset Additional Tools",
@@ -692,8 +704,9 @@
 				"GUID": "{46EFD8C0-233B-4E9A-9895-35A406AE7B2D}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 6,
-				"MINOR VERSION": 0
+				"MAJOR": 6,
+				"MINOR": 0,
+				"PATCH": "1"
 			},
 			{
 				"NAME": "Windows Software Development Kit - Windows 10.0.26100.3323",
@@ -706,8 +719,9 @@
 				"GUID": "{4b6ab9d2-303f-4074-8d59-dd86adced94e}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 10,
-				"MINOR VERSION": 1
+				"MAJOR": 10,
+				"MINOR": 1,
+				"PATCH": "26100"
 			},
 			{
 				"NAME": "Windows Software Development Kit - Windows 10.0.19041.5609",
@@ -720,8 +734,9 @@
 				"GUID": "{5f4dc51d-f151-4325-8ba1-8b26169529a9}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 10,
-				"MINOR VERSION": 1
+				"MAJOR": 10,
+				"MINOR": 1,
+				"PATCH": "19041"
 			},
 			{
 				"NAME": "Uninstall Java EBS",
@@ -734,8 +749,9 @@
 				"GUID": "{602FB6E5-B76F-4EE6-8D2D-3BE4692017DE}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -748,8 +764,9 @@
 				"GUID": "{60616405-B478-423E-B790-467E5CE845DD}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/06",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "Windows Software Development Kit - Windows 10.0.22621.3233",
@@ -762,8 +779,9 @@
 				"GUID": "{71684ad3-afc2-4a65-9d45-92ef58510f18}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 10,
-				"MINOR VERSION": 1
+				"MAJOR": 10,
+				"MINOR": 1,
+				"PATCH": "22621"
 			},
 			{
 				"NAME": "Dell Digital Delivery",
@@ -776,8 +794,9 @@
 				"GUID": "{7B2D0B6F-F02D-4363-ACDF-00DE6247ACBC}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2024/10/31",
-				"MAJOR VERSION": 3,
-				"MINOR VERSION": 5
+				"MAJOR": 3,
+				"MINOR": 5,
+				"PATCH": "2015"
 			},
 			{
 				"NAME": "Uninstall Java Other",
@@ -790,8 +809,9 @@
 				"GUID": "{7DD96DFA-985F-4D72-A61E-ED93B75F2918}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "WiX Toolset v3.14.1.8722",
@@ -804,8 +824,9 @@
 				"GUID": "{87475ca3-0418-47e5-a51f-de5bd3d0d9fb}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 3,
-				"MINOR VERSION": 14
+				"MAJOR": 3,
+				"MINOR": 14,
+				"PATCH": "1"
 			},
 			{
 				"NAME": "Outlook GLPI Form Addon",
@@ -818,8 +839,9 @@
 				"GUID": "{9635B7E9-80CF-48BD-8AA4-4CEC64605BC8}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/06",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -832,8 +854,9 @@
 				"GUID": "{9669D64E-D8E1-41EB-B169-95B25E87AC5E}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/06",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "WiX Toolset Additional Tools",
@@ -846,8 +869,9 @@
 				"GUID": "{A3D129B7-B572-4312-A369-D0DB30713F18}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": 5,
-				"MINOR VERSION": 0
+				"MAJOR": 5,
+				"MINOR": 0,
+				"PATCH": "2"
 			},
 			{
 				"NAME": "Microsoft Windows Desktop Runtime - 6.0.30 (x64)",
@@ -860,8 +884,9 @@
 				"GUID": "{b2b66c6f-6c27-49d1-846a-6c27d322b9bb}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 6,
-				"MINOR VERSION": 0
+				"MAJOR": 6,
+				"MINOR": 0,
+				"PATCH": "30"
 			},
 			{
 				"NAME": "Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501",
@@ -874,8 +899,9 @@
 				"GUID": "{b3c7f59f-dc40-4be9-829c-77dd292978ea}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": "",
-				"MINOR VERSION": ""
+				"MAJOR": "",
+				"MINOR": "",
+				"PATCH": "30501"
 			},
 			{
 				"NAME": "Windows Software Development Kit - Windows 10.0.22621.5040",
@@ -888,8 +914,9 @@
 				"GUID": "{b72d4013-dd88-405a-9f9d-e88c278dcefe}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 10,
-				"MINOR VERSION": 1
+				"MAJOR": 10,
+				"MINOR": 1,
+				"PATCH": "22621"
 			},
 			{
 				"NAME": "Microsoft Windows Desktop Runtime - 8.0.11 (x64)",
@@ -902,8 +929,9 @@
 				"GUID": "{bd40e761-3e88-4202-9b53-26c6bed3d467}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 8,
-				"MINOR VERSION": 0
+				"MAJOR": 8,
+				"MINOR": 0,
+				"PATCH": "11"
 			},
 			{
 				"NAME": "Uninstall Java Other",
@@ -916,8 +944,9 @@
 				"GUID": "{C28196E9-8778-46E8-9E26-5EE42DE6585D}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -930,8 +959,9 @@
 				"GUID": "{C4D659DC-C880-4C83-B2A8-FF99CAAB85D1}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/06",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "Dell SupportAssist Remediation",
@@ -944,8 +974,9 @@
 				"GUID": "{c7ccf084-ab05-431c-8474-6b66df04f996}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 5,
-				"MINOR VERSION": 5
+				"MAJOR": 5,
+				"MINOR": 5,
+				"PATCH": "13"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -958,8 +989,9 @@
 				"GUID": "{D3C78377-4991-4954-B90D-7D3989674CE3}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/06",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "UninstallJavaOther",
@@ -972,8 +1004,9 @@
 				"GUID": "{D6C1FB6B-0D45-4A02-AC53-6FD1A2717C28}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "Microsoft Visual C++ 2015-2022 Redistributable (x64) - 14.44.35211",
@@ -986,8 +1019,9 @@
 				"GUID": "{d8bbe9f9-7c5b-42c6-b715-9ee898a2e515}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 14,
-				"MINOR VERSION": 44
+				"MAJOR": 14,
+				"MINOR": 44,
+				"PATCH": "35211"
 			},
 			{
 				"NAME": "Uninstall Java Other",
@@ -1000,8 +1034,9 @@
 				"GUID": "{E3F3CBE2-0193-45FE-B158-47BEA23F37B1}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "Windows SDK AddOn",
@@ -1014,8 +1049,9 @@
 				"GUID": "{F1E37C98-16B7-421F-BA33-6C5B5400012A}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": 10,
-				"MINOR VERSION": 1
+				"MAJOR": 10,
+				"MINOR": 1,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "Git",
@@ -1028,8 +1064,9 @@
 				"GUID": "Git_is1",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "2025/03/06",
-				"MAJOR VERSION": 2,
-				"MINOR VERSION": 48
+				"MAJOR": 2,
+				"MINOR": 48,
+				"PATCH": "1"
 			},
 			{
 				"NAME": "Microsoft Visual Studio 2010 Tools for Office Runtime (x64)",
@@ -1042,8 +1079,9 @@
 				"GUID": "Microsoft Visual Studio 2010 Tools for Office Runtime (x64)",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": "4",
-				"MINOR VERSION": ""
+				"MAJOR": "4",
+				"MINOR": "",
+				"PATCH": "60910"
 			},
 			{
 				"NAME": "Module linguistique Microsoft Visual Studio 2010 Tools pour Office Runtime (x64) - FRA",
@@ -1056,8 +1094,9 @@
 				"GUID": "Microsoft Visual Studio 2010 Tools for Office Runtime (x64) Language Pack - FRA",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": "4",
-				"MINOR VERSION": ""
+				"MAJOR": "4",
+				"MINOR": "",
+				"PATCH": "60910"
 			},
 			{
 				"NAME": "Notepad++ (64-bit x64)",
@@ -1070,8 +1109,9 @@
 				"GUID": "Notepad++",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": 8,
-				"MINOR VERSION": 88
+				"MAJOR": 8,
+				"MINOR": 88,
+				"PATCH": "8"
 			},
 			{
 				"NAME": "Microsoft 365 Apps for enterprise - fr-fr",
@@ -1084,8 +1124,9 @@
 				"GUID": "O365ProPlusRetail - fr-fr",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": "",
-				"MINOR VERSION": ""
+				"MAJOR": "",
+				"MINOR": "",
+				"PATCH": "19127"
 			},
 			{
 				"NAME": "Microsoft OneDrive",
@@ -1098,8 +1139,9 @@
 				"GUID": "OneDriveSetup.exe",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "Unknown",
-				"MAJOR VERSION": "",
-				"MINOR VERSION": ""
+				"MAJOR": "",
+				"MINOR": "",
+				"PATCH": "1204"
 			},
 			{
 				"NAME": "Dell SupportAssist",
@@ -1112,8 +1154,9 @@
 				"GUID": "{00B9D238-5A72-4BD9-B2DC-0144D8DBD5C8}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2026/01/20",
-				"MAJOR VERSION": 4,
-				"MINOR VERSION": 10
+				"MAJOR": 4,
+				"MINOR": 10,
+				"PATCH": "6"
 			},
 			{
 				"NAME": "IIS 10.0 Express",
@@ -1126,8 +1169,9 @@
 				"GUID": "{0F4F67F8-21E1-422D-B31C-B3800F4D6E36}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/05",
-				"MAJOR VERSION": 10,
-				"MINOR VERSION": 0
+				"MAJOR": 10,
+				"MINOR": 0,
+				"PATCH": "10007"
 			},
 			{
 				"NAME": "Microsoft ODBC Driver 17 for SQL Server",
@@ -1140,8 +1184,9 @@
 				"GUID": "{10FA6775-2F58-4EC4-94AF-4CFC58456BE2}",
 				"LANGUAGE": "Français (France)",
 				"INSTALLATION DATE": "2025/08/05",
-				"MAJOR VERSION": 17,
-				"MINOR VERSION": 10
+				"MAJOR": 17,
+				"MINOR": 10,
+				"PATCH": "6"
 			},
 			{
 				"NAME": "Dell Update for Windows Universal",
@@ -1154,8 +1199,9 @@
 				"GUID": "{20E7100A-BADE-4287-8AAD-B498A1E51C13}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2024/10/31",
-				"MAJOR VERSION": 5,
-				"MINOR VERSION": 0
+				"MAJOR": 5,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "OpenVPN 2.6.13-I002 amd64",
@@ -1168,8 +1214,9 @@
 				"GUID": "{2A683384-562D-422F-8116-FA60F70C3740}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/03/25",
-				"MAJOR VERSION": 2,
-				"MINOR VERSION": 6
+				"MAJOR": 2,
+				"MINOR": 6,
+				"PATCH": "1302"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -1182,8 +1229,9 @@
 				"GUID": "{39FA89EA-0781-4251-9262-6F3CEDDDD1D0}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "SafeNet Authentication Client 10.9 R1",
@@ -1196,8 +1244,9 @@
 				"GUID": "{3F5D7752-7367-4E5F-B1D8-55CEA1654C73}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/04/11",
-				"MAJOR VERSION": 10,
-				"MINOR VERSION": 9
+				"MAJOR": 10,
+				"MINOR": 9,
+				"PATCH": "4482"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -1210,8 +1259,9 @@
 				"GUID": "{587744F7-737B-43B6-AFDE-86054B5BD232}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "WiX Toolset Command-Line Tools",
@@ -1224,8 +1274,9 @@
 				"GUID": "{64F01EA3-1A9A-46D0-BAA9-BCB2EE6C73A7}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": 5,
-				"MINOR VERSION": 0
+				"MAJOR": 5,
+				"MINOR": 0,
+				"PATCH": "2"
 			},
 			{
 				"NAME": "OCS Inventory Agent version 3.0.0",
@@ -1238,8 +1289,9 @@
 				"GUID": "{652EB54C-0A14-46AF-9F06-3BA7C294AFC9}_is1",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "2026/01/20",
-				"MAJOR VERSION": 3,
-				"MINOR VERSION": 0
+				"MAJOR": 3,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "Microsoft Visual Studio Installer",
@@ -1252,8 +1304,9 @@
 				"GUID": "{6F320B93-EE3C-4826-85E0-ADF79F8D4C61}",
 				"LANGUAGE": "Unknown",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": "",
-				"MINOR VERSION": ""
+				"MAJOR": "",
+				"MINOR": "",
+				"PATCH": "2084"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -1266,8 +1319,9 @@
 				"GUID": "{6F8070BE-239F-4157-8CFD-7B3624CF717D}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/08",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "Microsoft System CLR Types pour SQL Server 2019",
@@ -1280,8 +1334,9 @@
 				"GUID": "{72F6C1E8-F6B5-48C0-BF37-9606028A8F67}",
 				"LANGUAGE": "Français (France)",
 				"INSTALLATION DATE": "2024/11/04",
-				"MAJOR VERSION": 15,
-				"MINOR VERSION": 0
+				"MAJOR": 15,
+				"MINOR": 0,
+				"PATCH": "2000"
 			},
 			{
 				"NAME": "Microsoft .NET SDK 9.0.304 (x64) from Visual Studio",
@@ -1294,8 +1349,9 @@
 				"GUID": "{77D50DBE-C9D9-4EBF-9C54-172ACA940375}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/22",
-				"MAJOR VERSION": 9,
-				"MINOR VERSION": 3
+				"MAJOR": 9,
+				"MINOR": 3,
+				"PATCH": "425"
 			},
 			{
 				"NAME": "Strawberry Perl (64-bit)",
@@ -1308,8 +1364,9 @@
 				"GUID": "{8075BCC9-804A-1014-97A8-A0999374D9D1}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/03/06",
-				"MAJOR VERSION": 5,
-				"MINOR VERSION": 38
+				"MAJOR": 5,
+				"MINOR": 38,
+				"PATCH": "2002"
 			},
 			{
 				"NAME": "SupportAssist Recovery Assistant",
@@ -1322,8 +1379,9 @@
 				"GUID": "{818691EE-2FC0-43B2-AE6A-BBFCBBF43CE2}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2024/10/31",
-				"MAJOR VERSION": 5,
-				"MINOR VERSION": 5
+				"MAJOR": 5,
+				"MINOR": 5,
+				"PATCH": "12"
 			},
 			{
 				"NAME": "WiX Toolset Command-Line Tools",
@@ -1336,8 +1394,9 @@
 				"GUID": "{9C229372-F95A-49DE-9926-BD6DD1FF69FF}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 6,
-				"MINOR VERSION": 0
+				"MAJOR": 6,
+				"MINOR": 0,
+				"PATCH": "1"
 			},
 			{
 				"NAME": "ILSpy",
@@ -1350,8 +1409,9 @@
 				"GUID": "{A12FDAB1-731B-4A98-9749-D4815E96A1E0}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 9,
-				"MINOR VERSION": 1
+				"MAJOR": 9,
+				"MINOR": 1,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -1364,8 +1424,9 @@
 				"GUID": "{BBD44C5F-AA1D-4320-A713-6A8528866FF8}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -1378,8 +1439,9 @@
 				"GUID": "{BD065669-07AA-4279-8963-8CF4378A7C1A}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -1392,8 +1454,9 @@
 				"GUID": "{CB1FA37C-4C00-478C-82D2-B10A6DB0779D}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -1406,8 +1469,9 @@
 				"GUID": "{D19F64D6-5DD9-40FC-8D6B-B3D9BD19B8A6}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/28",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -1420,8 +1484,9 @@
 				"GUID": "{D1E01D86-B86A-4562-B378-90ECC7B55922}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			},
 			{
 				"NAME": "Microsoft Web Deploy 4.0",
@@ -1434,8 +1499,9 @@
 				"GUID": "{DE4FFB86-1944-4273-B040-92E920BD6861}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/05",
-				"MAJOR VERSION": 10,
-				"MINOR VERSION": 0
+				"MAJOR": 10,
+				"MINOR": 0,
+				"PATCH": "9419"
 			},
 			{
 				"NAME": "Microsoft SQL Server 2019 LocalDB ",
@@ -1448,8 +1514,9 @@
 				"GUID": "{E5B3A478-C4C3-49E3-8384-A12D4B2008D4}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/05",
-				"MAJOR VERSION": 15,
-				"MINOR VERSION": 0
+				"MAJOR": 15,
+				"MINOR": 0,
+				"PATCH": "4382"
 			},
 			{
 				"NAME": "OutlookGlpiFormAddon",
@@ -1462,8 +1529,9 @@
 				"GUID": "{E7BEBECB-AB86-4A45-868F-1679896A723A}",
 				"LANGUAGE": "Anglais (États-Unis)",
 				"INSTALLATION DATE": "2025/08/07",
-				"MAJOR VERSION": 1,
-				"MINOR VERSION": 0
+				"MAJOR": 1,
+				"MINOR": 0,
+				"PATCH": "0"
 			}
 		],
 		"SOUNDS": [
@@ -1545,6 +1613,12 @@
 				"RESOLUTION": "1920 x 1080"
 			}
 		],
-		"VIRTUAL MACHINES": []
+		"VIRTUAL MACHINES": [],
+		"OPERATING SYSTEM": [
+			{
+				"OS NAME": "Microsoft Windows 11 Pro",
+				"OS VERSION": "10.0.22621"
+			}
+		]
 	}
 }
