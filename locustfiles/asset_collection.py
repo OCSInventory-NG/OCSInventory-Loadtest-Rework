@@ -8,6 +8,9 @@ import uuid
 
 class AssetCollectionAPITest(HttpUser):
     wait_time = between(1, 5)
+    # Share of Linux machines kept up to date; the others run the release
+    # versions of their distribution (tools/build_inventories.py)
+    UPDATED_SHARE = 0.8
     token = None
     assets = None
     os_options = {
@@ -242,6 +245,8 @@ class AssetCollectionAPITest(HttpUser):
             # Linux: the packages of the simulated distribution
             # (tools/build_inventories.py); Windows and macOS: one inventory
             inventory = os_details.get("inventory", os_type)
+            if "inventory" in os_details and random.random() < self.UPDATED_SHARE:
+                inventory = f"{inventory}-updated"
             file_path = f"files/{inventory}_inventory.json"
             template_inventory = self.load_template_inventory(file_path)
 

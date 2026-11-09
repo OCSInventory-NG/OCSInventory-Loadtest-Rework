@@ -9,8 +9,11 @@ source package and architecture its distribution shipped at release time, and
 the packages a distribution does not have are left out. The hardware sections
 are kept from the base inventory.
 
-Release versions, not updates: the machines carry vulnerabilities that a later
-update fixed, which is what a scan has to find.
+Two inventories per OS:
+- <os>_inventory.json: the release versions, no update; the machine carries
+  the vulnerabilities that later updates fixed;
+- <os>-updated_inventory.json: the newest versions of the updates and
+  security repositories, as on a machine kept up to date.
 
     python3 tools/build_inventories.py [os ...]
 
@@ -33,10 +36,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "files"
 
 UBUNTU = "http://archive.ubuntu.com/ubuntu/dists/{dist}/{component}/binary-amd64/Packages.gz"
+UBUNTU_SECURITY = (
+    "http://security.ubuntu.com/ubuntu/dists/{dist}-security/{component}/"
+    "binary-amd64/Packages.gz"
+)
 # Debian point releases replace the packages of a suite: the snapshot of the
 # point release day gives the versions of that release
 DEBIAN = (
     "https://snapshot.debian.org/archive/debian/{date}/dists/{dist}/main/"
+    "binary-amd64/Packages.xz"
+)
+DEBIAN_CURRENT = "https://deb.debian.org/debian/dists/{dist}/main/binary-amd64/Packages.xz"
+DEBIAN_SECURITY = (
+    "https://security.debian.org/debian-security/dists/{dist}-security/main/"
     "binary-amd64/Packages.xz"
 )
 ROCKY = "https://dl.rockylinux.org/vault/rocky/{release}/{repo}/x86_64/os/"
@@ -115,6 +127,37 @@ DISTRIBUTIONS = {
     },
 }
 
+FEDORA_UPDATES = (
+    "https://archives.fedoraproject.org/pub/archive/fedora/linux/updates/"
+    "{release}/Everything/x86_64/"
+)
+
+
+def _ubuntu_updated(dist):
+    return [
+        url.format(dist=d, component=c)
+        for url, d in ((UBUNTU, dist), (UBUNTU, f"{dist}-updates"), (UBUNTU_SECURITY, dist))
+        for c in ("main", "universe")
+    ]
+
+
+# Indexes of a machine kept up to date: the newest version of each package
+UPDATED = {
+    "ubuntu-22.04": _ubuntu_updated("jammy"),
+    "ubuntu-20.04": _ubuntu_updated("focal"),
+    "debian-12": [DEBIAN_CURRENT.format(dist="bookworm"), DEBIAN_SECURITY.format(dist="bookworm")],
+    "debian-11": [DEBIAN_CURRENT.format(dist="bullseye"), DEBIAN_SECURITY.format(dist="bullseye")],
+    # The vaults keep the updates published during the minor release
+    "rhel-9": DISTRIBUTIONS["rhel-9"][2],
+    "centos-stream-9": DISTRIBUTIONS["centos-stream-9"][2],
+    "centos-8": DISTRIBUTIONS["centos-8"][2],
+    "rocky-8": DISTRIBUTIONS["rocky-8"][2],
+    **{
+        f"fedora-{release}": [FEDORA.format(release=release), FEDORA_UPDATES.format(release=release)]
+        for release in (39, 38, 37)
+    },
+}
+
 _NUMBERS = re.compile(r"^(?:\d+:)?(\d+)(?:\.(\d+))?(?:\.(\d+))?")
 
 
@@ -149,8 +192,53 @@ def numbers(version):
 # Debian family
 
 
-def deb_index(urls):
-    """{package: fields} of the Packages files, the first index first."""
+def _dpkg_order(char):
+    if char == "~":
+        return -1
+    if char.isdigit():
+        return 0
+    if char.isalpha():
+        return ord(char)
+    return ord(char) + 256
+
+
+def _dpkg_part(left, right):
+    while left or right:
+        a = re.match(r"\D*", left).group(0)
+        b = re.match(r"\D*", right).group(0)
+        for x, y in zip(a + "\0" * len(b), b + "\0" * len(a)):
+            x_order = _dpkg_order(x) if x != "\0" else 0
+            y_order = _dpkg_order(y) if y != "\0" else 0
+            if x_order != y_order:
+                return -1 if x_order < y_order else 1
+        left, right = left[len(a):], right[len(b):]
+        a = re.match(r"\d*", left).group(0)
+        b = re.match(r"\d*", right).group(0)
+        if int(a or 0) != int(b or 0):
+            return -1 if int(a or 0) < int(b or 0) else 1
+        left, right = left[len(a):], right[len(b):]
+    return 0
+
+
+def dpkg_compare(left, right):
+    """dpkg --compare-versions: -1, 0 or 1."""
+
+    def split(version):
+        epoch, _, rest = version.rpartition(":") if ":" in version else ("0", "", version)
+        upstream, _, revision = rest.rpartition("-") if "-" in rest else (rest, "", "0")
+        return int(epoch or 0), upstream, revision
+
+    (e1, u1, r1), (e2, u2, r2) = split(left), split(right)
+    if e1 != e2:
+        return -1 if e1 < e2 else 1
+    return _dpkg_part(u1, u2) or _dpkg_part(r1, r2)
+
+
+def deb_index(urls, newest=False):
+    """
+    {package: fields} of the Packages files: the first index first, or the
+    newest version when newest.
+    """
     packages = {}
     for url in urls:
         text = decompress(url, fetch(url)).decode("utf-8", "replace")
@@ -161,8 +249,14 @@ def deb_index(urls):
                     continue
                 key, _, value = line.partition(":")
                 fields[key] = value.strip()
-            if "Package" in fields:
-                packages.setdefault(fields["Package"], fields)
+            name = fields.get("Package")
+            if not name:
+                continue
+            known = packages.get(name)
+            if known is None or (
+                newest and dpkg_compare(fields["Version"], known["Version"]) > 0
+            ):
+                packages[name] = fields
     return packages
 
 
@@ -233,8 +327,11 @@ def evr_key(package):
     return cmp_to_key(compare)(package)
 
 
-def rpm_index(urls):
-    """{(name, arch): oldest package} of the repositories: the release one."""
+def rpm_index(urls, newest=False):
+    """
+    {(name, arch): package} of the repositories: the oldest version, the
+    release one, or the newest when newest.
+    """
     common = "{http://linux.duke.edu/metadata/common}"
     rpm = "{http://linux.duke.edu/metadata/rpm}"
     repo = "{http://linux.duke.edu/metadata/repo}"
@@ -269,7 +366,11 @@ def rpm_index(urls):
             if package["arch"] == "src":
                 continue
             key = (package["name"], package["arch"])
-            if key not in packages or evr_key(package) < evr_key(packages[key]):
+            if key not in packages:
+                packages[key] = package
+            elif newest and evr_key(package) > evr_key(packages[key]):
+                packages[key] = package
+            elif not newest and evr_key(package) < evr_key(packages[key]):
                 packages[key] = package
     return packages
 
@@ -334,15 +435,18 @@ def deb_kernel(index, template):
     return [], ""
 
 
-def build(name):
+def build(name, updated=False):
     base, os_release, urls = DISTRIBUTIONS[name]
-    print(name, flush=True)
+    if updated:
+        urls = UPDATED[name]
+    target = f"{name}-updated" if updated else name
+    print(target, flush=True)
     with open(ROOT / f"{base}_inventory.json", encoding="utf-8") as handle:
         data = json.load(handle)
     inventory = data["template_inventory"]
     software = []
     if base == "debian":
-        index = deb_index(urls)
+        index = deb_index(urls, newest=updated)
         template = inventory["SOFTWARES"][0]
         for item in inventory["SOFTWARES"]:
             package = item["NAME"].strip().split(":")[0]
@@ -355,7 +459,7 @@ def build(name):
         kernel, running = deb_kernel(index, template)
         software.extend(kernel)
     else:
-        index = rpm_index(urls)
+        index = rpm_index(urls, newest=updated)
         running = ""
         for item in inventory["SOFTWARES"]:
             package = rpm_lookup(index, item)
@@ -375,7 +479,7 @@ def build(name):
     if running:
         os_release["RUNNING_KERNEL"] = running
     inventory["OS RELEASE"] = [os_release]
-    with open(ROOT / f"{name}_inventory.json", "w", encoding="utf-8") as handle:
+    with open(ROOT / f"{target}_inventory.json", "w", encoding="utf-8") as handle:
         json.dump(data, handle, indent="\t", ensure_ascii=False)
     print(
         f"  {len(software)} packages of {len(index)} in the index,"
@@ -387,3 +491,4 @@ def build(name):
 if __name__ == "__main__":
     for name in sys.argv[1:] or DISTRIBUTIONS:
         build(name)
+        build(name, updated=True)
